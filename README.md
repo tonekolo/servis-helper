@@ -1,1 +1,12 @@
 # Servis Helper
+
+Namizna aplikacija za Windows za vodenje evidenc vozil, opravljenih servisov in samodejnih e-poštnih opomnikov.
+
+## Prenos aplikacije (Windows)
+
+**[Klikni tukaj za prenos zadnje različice (.exe)](https://github.com/tonekolo/servis-helper/releases/latest)**
+
+*(Na odprti strani pod razdelkom **Assets** klikni datoteko `Servis.Helper.Setup.1.0.0.exe` in zaženi namestitev.)*
+
+### Pomembno ob prvem zagonu
+Ker aplikacija nima plačljivega digitalnega podpisa, bo Windows ob namestitvi prikazal modro opozorilo (*Sistem Windows je zaščitil vaš računalnik*). Kliknite **Več informacij (More info)** in nato **Vseeno zaženi (Run anyway)**.
