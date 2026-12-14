@@ -10,3 +10,4 @@ Namizna aplikacija za Windows za vodenje evidenc vozil, opravljenih servisov in 
 
 ### Pomembno ob prvem zagonu
 Ker aplikacija nima plačljivega digitalnega podpisa, bo Windows ob namestitvi prikazal modro opozorilo (*Sistem Windows je zaščitil vaš računalnik*). Kliknite **Več informacij (More info)** in nato **Vseeno zaženi (Run anyway)**.
+[Navodila_za_uporabo.pdf](https://github.com/user-attachments/files/36352331/Navodila_za_uporabo.pdf)
