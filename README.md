@@ -13,7 +13,7 @@ Ker aplikacija nima plačljivega digitalnega podpisa, bo Windows ob namestitvi p
 
 Navodila za uporabo si lahko prenesete na povezavi: 
 
-<a href="https://github.com/user-attachments/files/36352331/Navodila_za_uporabo.pdf">Navodila za uporabo.pdf</a>
+<a href="https://github.com/user-attachments/files/36352331/Navodila_za_uporabo.pdf">Navodila za uporabo.pdf</a> (zadnja posodobljena verzija navodil je na voljo ob najnovejši različici programa na zgornji povezavi)
 
 <br><br>
 
