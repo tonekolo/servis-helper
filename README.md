@@ -19,6 +19,13 @@ Navodila za uporabo si lahko prenesete na povezavi:
 
 
 
+
+
+
+
+
+
+
 Spletna različica (za uporabo na telefonu):
 
 https://servishelper.netlify.app/ (ne bo prejemala posodobitev)
