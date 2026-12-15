@@ -14,3 +14,9 @@ Ker aplikacija nima plačljivega digitalnega podpisa, bo Windows ob namestitvi p
 Navodila za uporabo si lahko prenesete na povezavi: 
 
 [Navodila_za_uporabo.pdf](https://github.com/user-attachments/files/36352331/Navodila_za_uporabo.pdf)
+
+
+
+Spletna različica (za uporabo na telefonu):
+
+https://servishelper.netlify.app/ (ne bo prejemala posodobitev)
